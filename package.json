@@ -1,0 +1,26 @@
+{
+  "name": "my-excalidraw",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "build": "vite build web",
+    "start": "node server/index.js",
+    "set-password": "node server/set-password.js",
+    "test": "node --test --test-force-exit --test-timeout=60000 test/sync.test.js test/server.test.js",
+    "test:browser": "node test/browser.test.js"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  }
+}
